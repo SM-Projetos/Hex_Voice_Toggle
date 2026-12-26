@@ -1,5 +1,7 @@
 # Hex Voice Toggle
 
+**Português** | [English](README.en.md)
+
 Widget nativo do **KDE Plasma 6** para controlar o ditado do Hex diretamente do painel.
 
 O widget mostra um único botão redondo de microfone, sem popup, e reflete o estado real do Hex por meio da CLI oficial. Um clique — ou o atalho global configurável — inicia e encerra a captura usando sempre o mesmo comando: `hex dictation toggle --json`.
@@ -98,6 +100,7 @@ Configurações persistidas:
 ```text
 .
 ├── LICENSE
+├── README.en.md
 ├── README.md
 ├── configure-panel.sh
 ├── install.sh
