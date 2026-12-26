@@ -1,0 +1,22 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Sergio"
+            }
+        ],
+        "Category": "Utilities",
+        "Description": "Botão de microfone que alterna o ditado do Hex e mostra o estado real",
+        "Description[en]": "Microphone button that toggles Hex dictation and shows its live status",
+        "Description[pt_BR]": "Botão de microfone que alterna o ditado do Hex e mostra o estado real",
+        "Icon": "audio-input-microphone",
+        "Id": "org.hex.voicetoggle",
+        "License": "GPL-3.0-or-later",
+        "Name": "Hex Voice Toggle",
+        "Name[en]": "Hex Voice Toggle",
+        "Name[pt_BR]": "Hex Voice Toggle",
+        "Version": "1.1.0"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
